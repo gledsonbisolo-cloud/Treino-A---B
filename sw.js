@@ -1,4 +1,4 @@
-const CACHE = 'treino-ab-v2';
+const CACHE = 'treino-ab-v3';
 const APP_SHELL = [
   './',
   './manifest.json',
