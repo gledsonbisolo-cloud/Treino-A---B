@@ -1,9 +1,9 @@
-const CACHE='treino-ab-v7';
+const CACHE='treino-ab-v8';
 const APP_SHELL=[
 './',
 './manifest.json',
-'./treino-a-poster-8.webp?v=7',
-'./treino-b-poster-8.webp?v=7',
+'./treino-a-poster.png?v=8',
+'./treino-b-poster.png?v=8',
 './icon-180.png',
 './icon-192.png',
 './icon-512.png'
